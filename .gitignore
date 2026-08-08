@@ -1,0 +1,27 @@
+# Data files
+*.csv
+*.zip
+
+# Model weights
+*.pkl
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# MacOS / Windows
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+output/
+submit_zips/
+logs/
